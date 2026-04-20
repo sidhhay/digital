@@ -64,6 +64,9 @@ CREATE TABLE Risk_Assessment (
     FOREIGN KEY (patient_id) REFERENCES Patient(patient_id)
 );
 
+CREATE SEQUENCE alert_seq START WITH 100 INCREMENT BY 1;
+CREATE SEQUENCE risk_seq START WITH 100 INCREMENT BY 1;
+
 -- ALERT
 CREATE TABLE Alert (
     alert_id NUMBER PRIMARY KEY,
@@ -72,5 +75,15 @@ CREATE TABLE Alert (
     severity VARCHAR2(10),
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     FOREIGN KEY (risk_id) REFERENCES Risk_Assessment(risk_id)
+);
+
+-- MEDICAL HISTORY
+CREATE TABLE Medical_History (
+    history_id NUMBER PRIMARY KEY,
+    patient_id NUMBER,
+    condition VARCHAR2(100),
+    diagnosis_date DATE,
+    notes VARCHAR2(500),
+    FOREIGN KEY (patient_id) REFERENCES Patient(patient_id)
 );
     

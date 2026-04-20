@@ -1,36 +1,36 @@
-# Digital Twin Diabetes Management System
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Overview
+## Getting Started
 
-This project is a DBMS-based healthcare system that models a digital twin for diabetic patients. It stores patient data, monitors glucose levels, and generates risk assessments and alerts.
+First, run the development server:
 
-##  Features
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-* Patient data management
-* Glucose monitoring (time-series)
-* Lifestyle and medication tracking
-* Risk assessment system
-* Alert generation for high-risk patients
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-##  Database Design
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-* ER Diagram included
-* Normalized schema (3NF)
-* Relationships: 1:N, M:N (resolved using bridge table)
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-##  Technologies
+## Learn More
 
-* Oracle SQL / PL-SQL
-* DBMS concepts (DDL, DML, Constraints)
+To learn more about Next.js, take a look at the following resources:
 
-## Future Work
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-* Trigger-based alert automation
-* Backend API integration
-* Frontend dashboard
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Project Structure
+## Deploy on Vercel
 
-* `sql/` → database scripts
-* `docs/` → diagrams
-* `README.md` → documentation
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

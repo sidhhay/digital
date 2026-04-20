@@ -198,6 +198,21 @@ INSERT INTO Risk_Assessment VALUES (14,14,145,'LOW',DATE '2026-04-03');
 INSERT INTO Risk_Assessment VALUES (15,15,200,'HIGH',DATE '2026-04-03');
 --alert
 INSERT INTO Alert VALUES (1,3,'High glucose detected','HIGH',CURRENT_TIMESTAMP);
+INSERT INTO Alert VALUES (2,5,'Critical glucose levels','CRITICAL',CURRENT_TIMESTAMP);
+INSERT INTO Alert VALUES (3,7,'Elevated risk','HIGH',CURRENT_TIMESTAMP);
+INSERT INTO Alert VALUES (4,9,'High glucose detected','HIGH',CURRENT_TIMESTAMP);
+INSERT INTO Alert VALUES (5,11,'Critical glucose levels','CRITICAL',CURRENT_TIMESTAMP);
+--medical history
+INSERT INTO Medical_History VALUES (1,1,'Hypertension',DATE '2020-01-15','Patient has controlled hypertension with medication.');
+INSERT INTO Medical_History VALUES (2,2,'Gestational Diabetes',DATE '2022-05-10','Resolved after pregnancy, now Type 1.');
+INSERT INTO Medical_History VALUES (3,3,'Obesity',DATE '2018-03-20','Weight management ongoing.');
+INSERT INTO Medical_History VALUES (4,4,'Thyroid Disorder',DATE '2021-07-05','Hypothyroidism, on levothyroxine.');
+INSERT INTO Medical_History VALUES (5,5,'Heart Disease',DATE '2019-11-12','Family history, regular checkups.');
+INSERT INTO Medical_History VALUES (6,6,'Kidney Issues',DATE '2023-02-18','Mild CKD, monitoring required.');
+INSERT INTO Medical_History VALUES (7,7,'Neuropathy',DATE '2020-09-25','Diabetic neuropathy in feet.');
+INSERT INTO Medical_History VALUES (8,8,'Retinopathy',DATE '2021-12-30','Early diabetic retinopathy.');
+INSERT INTO Medical_History VALUES (9,9,'Depression',DATE '2022-08-14','Mild depression, therapy ongoing.');
+INSERT INTO Medical_History VALUES (10,10,'Anemia',DATE '2023-04-22','Iron deficiency anemia.');
 INSERT INTO Alert VALUES (2,5,'Critical glucose level','HIGH',CURRENT_TIMESTAMP);
 INSERT INTO Alert VALUES (3,7,'High glucose trend detected','HIGH',CURRENT_TIMESTAMP);
 INSERT INTO Alert VALUES (4,9,'Critical glucose level','HIGH',CURRENT_TIMESTAMP);

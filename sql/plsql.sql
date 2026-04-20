@@ -1,6 +1,10 @@
---created a sequence of numbers which we will increment
+--created sequences of numbers which we will increment
 create sequence alert_seq start with 100
-increment by 1
+increment by 1;
+
+create sequence risk_seq start with 100
+increment by 1;
+
 --TO GENERATE A ALERT WITH HIGH GLUCOSE READING
 CREATE OR REPLACE TRIGGER glucose_alert_trigger
 AFTER INSERT ON Glucose_Reading
@@ -37,7 +41,13 @@ END;
 --risk updataion trigger
 CREATE OR REPLACE TRIGGER update_risk_trigger
 AFTER INSERT ON Glucose_Reading
+DECLARE
+    v_next_risk_id NUMBER;
 BEGIN
+    SELECT COALESCE(MAX(risk_id), 0) + 1
+    INTO v_next_risk_id
+    FROM Risk_Assessment;
+
     MERGE INTO Risk_Assessment r
     USING (
         SELECT 
@@ -68,7 +78,7 @@ BEGIN
             assessment_date
         )
         VALUES (
-            risk_seq.NEXTVAL,
+            v_next_risk_id,
             g.patient_id,
             g.avg_glucose,
             g.risk_level,
